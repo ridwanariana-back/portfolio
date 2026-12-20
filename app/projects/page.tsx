@@ -4,6 +4,13 @@ import { ArrowUpRight } from "lucide-react";
 
 const projects = [
   {
+    title: "Nihao",
+    description: "Learn Mandarin HSK 1–6 — 4,991 words, dictionary, flashcards, practice questions, and pronunciation training with Google sign-in and cloud-synced progress.",
+    image: "/projects/nihao.png",
+    tags: ["Next.js", "Mandarin", "HSK 1–6", "Auth.js"],
+    slug: "nihao",
+  },
+  {
   title: "LuxeFinance",
   description: "Personal finance and wealth management platform designed to track transactions, analyze spending habits, and manage budgets efficiently.",
   image: "/projects/luxefinance.png", // Jangan lupa sesuaikan gambar screenshot proyek ini di folder public/projects/

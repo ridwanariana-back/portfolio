@@ -5,6 +5,24 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 
 // Projects Data Dictionary
 const projectsData: Record<string, any> = {
+  "nihao": {
+    title: "Nihao",
+    description: "A Mandarin learning web app for HSK 1–6 with 4,991 words, dictionary, flashcards, practice questions, and pronunciation training.",
+    fullDescription: "Nihao is a bilingual (English/Indonesian) Mandarin learning platform covering HSK 1–6. It offers a searchable dictionary with text-to-speech, flashcard lessons, four practice modes, and pronunciation training with a microphone diagnostic plus no-mic alternatives. Progress is saved per account on the server with Google sign-in (Auth.js), and a Guest mode lets anyone try every feature without an account. A red-panda mascot named Hong guides learners from the corner of the screen.",
+    image: "/projects/nihao.png",
+    github: "https://github.com/ridwanariana-back/nihao",
+    demo: "https://nihao-mocha.vercel.app",
+    tags: ["Next.js", "Tailwind CSS", "Auth.js", "Neon PostgreSQL", "Vercel Blob"],
+    features: [
+      "4,991 HSK 1–6 Words with Bilingual Meanings",
+      "Dictionary with Text-to-Speech & Memorization Tracking",
+      "Flashcard Lessons & 4 Practice Modes (10 Questions/Session)",
+      "Pronunciation Training with Mic Diagnostic & No-Mic Modes",
+      "Google Sign-In & Guest Mode with Cloud-Synced Progress"
+    ],
+    challenge: "The main challenge was making pronunciation practice work everywhere: microphone permission behaves differently across browsers and embedded views, so I built a mic diagnostic panel plus no-mic practice modes (listen-and-choose, tone guessing, pinyin typing) so learning never stalls when the mic is unavailable.",
+    role: "Full-Stack Developer & UI Designer"
+  },
   "bioexplorer": {
     title: "BioExplorer",
     description: "An interactive biodiversity exploration platform that connects researchers with real-time global species data.",
@@ -199,7 +217,7 @@ export default async function ProjectDetailPage({
                   Role
                 </p>
                 <p className="text-slate-300 text-sm font-medium">
-                  Frontend Developer & UI Designer
+                  {project.role || "Frontend Developer & UI Designer"}
                 </p>
               </div>
             </div>

@@ -16,18 +16,18 @@ const featuredProjects = [
     slug: "nihao",
   },
   {
+    title: "RidShowcase",
+    description: "A bilingual showcase and catalog of 20 ready-to-use website templates — search, filter by category, preview live demos, and order via WhatsApp.",
+    image: "/projects/ridshowcase.png",
+    tags: ["Next.js", "Templates", "Drizzle ORM", "Neon PostgreSQL"],
+    slug: "ridshowcase",
+  },
+  {
     title: "LuxeFinance",
     description: "Personal finance and wealth management platform designed to track transactions, analyze spending habits, and manage budgets efficiently.",
     image: "/projects/luxefinance.png",
     tags: ["Next.js", "Finance", "Dashboard", "Tailwind CSS"],
     slug: "luxefinance",
-  },
-  {
-    title: "BioExplorer",
-    description: "Interactive biodiversity exploration platform with real-time data.",
-    image: "/projects/bioexplorer-hero.png",
-    tags: ["Next.js", "Biology", "API"],
-    slug: "bioexplorer",
   },
 ];
 

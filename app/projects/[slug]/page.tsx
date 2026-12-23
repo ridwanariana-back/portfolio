@@ -23,6 +23,24 @@ const projectsData: Record<string, any> = {
     challenge: "The main challenge was making pronunciation practice work everywhere: microphone permission behaves differently across browsers and embedded views, so I built a mic diagnostic panel plus no-mic practice modes (listen-and-choose, tone guessing, pinyin typing) so learning never stalls when the mic is unavailable.",
     role: "Full-Stack Developer & UI Designer"
   },
+  "ridshowcase": {
+    title: "RidShowcase",
+    description: "A bilingual template showcase and catalog with 20 ready-to-use website templates, searchable and filterable by category, with live demos and WhatsApp ordering.",
+    fullDescription: "RidShowcase is a bilingual (English/Indonesian) showcase and catalog for ready-to-use website templates. Visitors can search from the full-screen hero, filter by 16 categories, open a template detail page with a live demo and related templates, and order through WhatsApp. It runs on Next.js 16 with Tailwind CSS, Drizzle ORM and Neon PostgreSQL, next-intl for two languages (English by default), and automatic light/dark themes. A password-protected admin panel manages the catalog, with template images stored in Vercel Blob.",
+    image: "/projects/ridshowcase.png",
+    github: "https://github.com/ridwanariana-back/ridshowcase",
+    demo: "https://ridshowcase.vercel.app",
+    tags: ["Next.js", "Tailwind CSS", "Drizzle ORM", "Neon PostgreSQL", "next-intl"],
+    features: [
+      "20 Ready-to-Use Website Templates across 16 Categories",
+      "Full-Screen Search Hero with Category Filter & Badges",
+      "Template Detail Pages with Live Demo & Related Templates",
+      "Bilingual Interface (English/Indonesian) with Light/Dark Themes",
+      "Password-Protected Admin to Add & Manage Templates"
+    ],
+    challenge: "The main challenge was growing the catalog from 7 similar landing pages to 20 templates across 16 categories without making it feel repetitive. I rebuilt the layout with category filters, badges, pagination, and related templates, then filled the catalog with 13 new template types — wedding invitations, clinics, online courses, travel, and more — each with its own private repository and live demo.",
+    role: "Full-Stack Developer & UI Designer"
+  },
   "bioexplorer": {
     title: "BioExplorer",
     description: "An interactive biodiversity exploration platform that connects researchers with real-time global species data.",

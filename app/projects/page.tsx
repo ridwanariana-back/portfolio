@@ -11,6 +11,13 @@ const projects = [
     slug: "nihao",
   },
   {
+    title: "RidShowcase",
+    description: "A bilingual showcase and catalog of 20 ready-to-use website templates — search, filter by category, preview live demos, and order via WhatsApp.",
+    image: "/projects/ridshowcase.png",
+    tags: ["Next.js", "Templates", "Drizzle ORM", "Neon PostgreSQL"],
+    slug: "ridshowcase",
+  },
+  {
   title: "LuxeFinance",
   description: "Personal finance and wealth management platform designed to track transactions, analyze spending habits, and manage budgets efficiently.",
   image: "/projects/luxefinance.png", // Jangan lupa sesuaikan gambar screenshot proyek ini di folder public/projects/
